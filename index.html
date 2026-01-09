@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>const pecundang=()=>window.alert("Apakah hanya segitu kemampuanmu sampai kau hapus syntax itu?")
+    </script>    
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="pecundang()" id="btn" style="padding: 15px; border-radius: 20px;background-color: rgb(246, 202, 145); border: none;">Mari Kita Mulai 😁</button>
+
+    <script>
+        const btn = document.getElementById("btn");
+
+        btn.style.position = "absolute";
+
+        btn.addEventListener("mousemove", () => {
+            btn.style.left = Math.random() * 400 + "px";
+            btn.style.top = Math.random() * 400 + "px";
+        });
+
+</script>
+</body>
+</html>
